@@ -1,0 +1,107 @@
+{
+  "heads": {
+    "R1": {
+      "period": 4,
+      "phase": 0
+    },
+    "R2": {
+      "period": 4,
+      "phase": 0
+    }
+  },
+  "possible": [
+    {
+      "id": "local",
+      "sameReturn": 8,
+      "sector": "front"
+    },
+    {
+      "id": "other",
+      "sameReturn": 8,
+      "sector": "side"
+    }
+  ],
+  "targets": {
+    "fit1": [
+      "front"
+    ],
+    "fit2": [
+      "front",
+      "side"
+    ]
+  },
+  "events": [
+    {
+      "device": "R1",
+      "kind": "rx",
+      "fit": 1,
+      "beam": 1,
+      "distance": 8,
+      "span": [
+        1,
+        2
+      ]
+    },
+    {
+      "device": "R2",
+      "kind": "ready",
+      "phase": 2,
+      "at": 2
+    },
+    {
+      "device": "board",
+      "kind": "moved",
+      "fit": 2,
+      "at": 3
+    },
+    {
+      "device": "R1",
+      "kind": "rx",
+      "fit": 1,
+      "beam": 2,
+      "distance": 8,
+      "span": [
+        2,
+        3
+      ],
+      "received": 5
+    },
+    {
+      "device": "R2",
+      "kind": "observed-phase",
+      "phase": 2,
+      "at": 5
+    },
+    {
+      "device": "R1",
+      "kind": "rx",
+      "fit": 2,
+      "beam": 4,
+      "face": "side",
+      "distance": 9,
+      "span": [
+        5,
+        6
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "type": "phase-only",
+      "span": [
+        3,
+        5
+      ],
+      "price": 1
+    },
+    {
+      "type": "side-solo",
+      "span": [
+        5,
+        7
+      ],
+      "price": 2
+    }
+  ],
+  "budget": 2
+}
